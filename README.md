@@ -1,7 +1,5 @@
 # Quantum Random Generator
 
-## About the Project
-
 The Quantum Random Number Generator is a Python-based project that demonstrates random number generation using fundamental quantum computing concepts. It uses Qiskit to create quantum circuits, apply the Hadamard gate to generate superposition, and measure qubits to obtain binary outcomes.
 
 The project includes four applications:
